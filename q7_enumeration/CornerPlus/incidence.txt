@@ -1,0 +1,4 @@
+Count of directions with 43 edges and one 132-edge side, by class [(0, 1234), (1, 130), (2, 36), (3, 22)]
+Example attaining the largest count (row, counts, sides) (18, [40, 43, 43, 43, 45, 45, 45], [[132, 132], [129, 132], [129, 132], [129, 132], [130, 129], [130, 129], [130, 129]])
+Minimum direction size [(40, 282), (41, 461), (42, 660), (43, 19)]
+Degree distributions Counter({((4, 32), (5, 96)): 1422})
