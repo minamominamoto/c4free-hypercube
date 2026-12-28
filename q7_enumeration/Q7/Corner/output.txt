@@ -1,0 +1,21 @@
+Q5 54 classes 39747
+Q5 55 classes 546
+Q5 56 classes 11
+Q6 split 55+55+22 cumulative 33
+Q6 split 56+54+22 cumulative 33
+Q6 split 56+55+21 cumulative 80
+Q6 split 56+56+20 cumulative 122
+Q6 representatives 122 near sides 1087
+frames 5886 spoke sizes 4655 pair filter 1188
+unrestricted-rest maximum 303
+0=0 2=1 3=1 6=0 directions 43 41 43 43 43 47 43
+6c5e7c76772d675d1f6b2e36755b752f6c7c5d391f2d67397b6b2e5e7a7a572f7a5e332f787c395d1f7973792f5b7a7a75335d2f1f73767674367c5e2f7557755b656b71593d78783d573d336e6e4f3b57656b1d3e3e5b3756743e7c6d4f6d374f73363e5d633d673b57666e3b654f654f39731d37695b6d5e3e636b374f6a6a
+minimum-43 maximum 301
+2=1 4=1 5=0 6=0 directions 43 43 43 43 43 43 43
+477937793d1b1d73552f355b6e6e6f73271f7a765e7c7a7c376b5e766d6b6d1f4f336e6e751b5d2f5d73795b757978786d1f6d2b5e76372b3a7c5e7c3a36375f6e7a3b473e3a1b6f792f3d67595d5c5c2e3e576b7557756b1f4d734d7676731f712771476b3d533d726466645a5e574f7b2d572d6b573e3e1e4e674b3d373d4b
+Independent frames 5886
+Unrestricted, at least 304 / 303: 0 / 6
+Minimum 43, at least 302 / 301: 0 / 5
+Verified unrestricted-rest 303 edges, four 132-edge faces, no square
+Verified minimum-43 301 edges, four 132-edge faces, no square
+Both one-bit errors rejected

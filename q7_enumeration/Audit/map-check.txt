@@ -1,0 +1,6 @@
+odd-square classes and labelled weight 75 17158400
+other classes and labelled weight 1347 248086720
+manifest 5917 exact maps to 1422 distinct target rows
+census 1422 exact maps to 1422 distinct target rows
+reference 180 exact maps to 180 distinct target rows
+PASS every image edge set and both parity tests

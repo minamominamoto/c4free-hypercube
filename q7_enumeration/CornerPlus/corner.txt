@@ -1,0 +1,16 @@
+anchor interfaces 1111, distinct labelled extensions 70356
+frames 5886, visited 16187, leaves 0, relaxed 0, original 0
+inner edges -3, frames 152, relaxed feasible 0
+inner edges -1, frames 238, relaxed feasible 0
+inner edges 0, frames 179, relaxed feasible 0
+inner edges 1, frames 922, relaxed feasible 0
+inner edges 2, frames 697, relaxed feasible 0
+inner edges 3, frames 375, relaxed feasible 0
+inner edges 4, frames 562, relaxed feasible 0
+inner edges 5, frames 964, relaxed feasible 0
+inner edges 6, frames 988, relaxed feasible 0
+inner edges 7, frames 583, relaxed feasible 0
+inner edges 8, frames 193, relaxed feasible 0
+inner edges 9, frames 33, relaxed feasible 0
+Spokes only 39, inner edge capacity 0
+Positive controls recovered 304 from 19 orbits

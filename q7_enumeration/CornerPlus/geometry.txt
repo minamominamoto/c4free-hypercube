@@ -1,0 +1,2 @@
+All 560 corners match. Hidden vertices 8. Edge counts by hidden endpoint count [(0, 404), (1, 32), (2, 12)]
+Squares by number of hidden vertices [(0, 570), (1, 48), (2, 48), (4, 6)]
