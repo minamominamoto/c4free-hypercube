@@ -1,0 +1,7 @@
+Constructed before opening either target list: 5917 completions from 202 contributing anchors, 1422 classes.
+Labelled: 265245120 marked: 1050094080 nonempty class-category checks: 1844
+All squares odd: 75 trivial stabilizer: 28 order prime to 3: 60
+Split by two smallest direction counts: [((40, 40), 25), ((40, 41), 11), ((40, 42), 84), ((40, 43), 77), ((40, 44), 85), ((41, 41), 67), ((41, 42), 165), ((41, 43), 229), ((42, 42), 318), ((42, 43), 342), ((43, 43), 19)]
+census mapped 1422 labelled 265245120 odd 75 order prime to 3 60
+reference mapped 180 labelled 34227200 odd 6 order prime to 3 0
+PASS all explicit maps, stabilizers and class-by-class marked masses
