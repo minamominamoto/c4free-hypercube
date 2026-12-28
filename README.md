@@ -10,12 +10,11 @@ Method*). This repository now corresponds to the **revised** manuscript,
 Frustrated Models, and Computational Structure*, which supersedes v4's
 Q8 result — see "What changed" below.
 
-> **Identifier caution:** the arXiv identifier above currently resolves to
-> **v4** (2026-05-13); this revision has not yet been posted there. v4 still
-> carries claims withdrawn here (the 680-edge conjecture, the sampled 36–260
+> **Identifier note:** the arXiv identifier above resolves to **v5**
+> (2026-08-28), which is this revised manuscript. v4 (2026-05-13) and earlier
+> carry claims withdrawn here (the 680-edge conjecture, the sampled 36–260
 > Hamming range, the incorrect Q6 degree sequence, and the "ILP-based proof"
-> framing), so until the revision is posted, treat this repository — not the
-> arXiv page — as the current state of the work.
+> framing); please read and cite v5.
 
 ## Main results
 
@@ -384,8 +383,8 @@ scip -f q6_ilp.mps          # SCIP
 ```
 Minamo Minamoto (2026). C4-Free Subgraphs of the Hypercubes Q6, Q7, and Q8:
 Odd Squares, Fully Frustrated Models, and Computational Structure.
-(Revision of arXiv:2603.29127; note that this identifier resolves to v4
-until the revision is posted — v4 predates the corrections listed under
+(Revision of arXiv:2603.29127; this identifier resolves to v5, the
+revised manuscript — v4 predates the corrections listed under
 "What changed" above.)
 ```
 
