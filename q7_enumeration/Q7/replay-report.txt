@@ -1,0 +1,247 @@
+JOBS=8 bash replay.sh regenerate
+Run-specific paths elided. Timings are machine specific.
+
+Working directory replay/<run>
+Q3 masks 4096 legal 2902 legal with both parallel final edges 527
+exact independent-set comparisons 9437184
+coordinate-frame comparisons 3840
+census.csv verified 1422 distinct classes.
+No collisions. Total 1422 orbits, 265245120 labelled solutions.
+Orbits by matching pairs 0=445 1=272 2=173 3=75 4=66 5=14 6=25 7=26 8=34 9=14 10=40 11=28 12=49 13=38 14=50 15=32 16=31 17=7 18=3
+Q7 single-edge additions 204768 unblocked 0
+Squares formed per addition (one graph per orbit) [(2, 979), (3, 70964), (4, 96768), (5, 36057)]
+Minimum per orbit [(2, 291), (3, 1131)]
+Witness k=3 representative 1 remove 64 128 192 add 256 320 384
+k=2 unordered labelled pairs 0
+  0 neighbours: 1422 representatives, 265245120 labelled
+k=3 unordered labelled pairs 1023805440
+  0 neighbours: 33 representatives, 11733120 labelled
+  4 neighbours: 155 representatives, 33546240 labelled
+  6 neighbours: 339 representatives, 68382720 labelled
+  8 neighbours: 399 representatives, 62039040 labelled
+  9 neighbours: 132 representatives, 28385280 labelled
+  11 neighbours: 230 representatives, 46448640 labelled
+  14 neighbours: 76 representatives, 9031680 labelled
+  18 neighbours: 11 representatives, 1612800 labelled
+  20 neighbours: 35 representatives, 2956800 labelled
+  23 neighbours: 7 representatives, 1075200 labelled
+  32 neighbours: 5 representatives, 33600 labelled
+k=3 deletion dirs 3 insertion dirs 3 ordered 2047610880
+Representatives by excess over pivot-only count [(0, 1422)]
+Pivot counts [(0, 33), (4, 155), (6, 339), (8, 399), (9, 132), (11, 230), (14, 76), (18, 11), (20, 35), (23, 7), (32, 5)]
+Individual pivot obstruction types [((3, 3, 3), 11847)]
+Unordered labelled pivot pairs 1023805440
+Q3 direct / weighted join 2902 graphs 23 cells 5682 marks. Both tie types checked.
+24 8 1
+23 192 1
+22 7552 30
+21 158144 0
+20 1553936 0
+Q5 56 pairs 67688 ways 254 orbits 11
+empty 0 count 11
+Q5 55 pairs 338456 ways 23721 orbits 546
+empty 0 count 501
+empty 1 count 45
+Q5 54 pairs 1799160 ways 966301 orbits 39747
+empty 0 count 34039
+empty 1 count 5266
+empty 2 count 434
+empty 3 count 7
+empty 4 count 1
+132 56 + 56 orbits 42 tried 195840 passed 68456 feasible 1804 total 1804
+132 56 + 55 orbits 89 tried 5930496 passed 759313 feasible 2548 total 2552
+132 56 + 54 orbits 119 tried 11549952 passed 893327 feasible 2990 total 2994
+132 55 + 55 orbits 122 tried 17315520 passed 984634 feasible 3154 total 3158
+132 Q6 122 orbits 3375360 labelled.
+empty 0 count 122
+min degree 3 count 121
+min degree 4 count 1
+131 56 + 56 orbits 848 tried 195840 passed 131824 feasible 2016 total 37728
+131 56 + 55 orbits 6577 tried 14163456 passed 5059409 feasible 23832 total 77390
+131 56 + 54 orbits 10406 tried 332079360 passed 46415070 feasible 45978 total 111518
+131 55 + 55 orbits 12114 tried 516588096 passed 61916553 feasible 52422 total 121871
+131 Q6 12114 orbits 543928320 labelled.
+empty 0 count 9588
+empty 1 count 2443
+empty 2 count 83
+min degree 2 count 1098
+min degree 3 count 11013
+min degree 4 count 3
+Q5 e=56 classes 11 labelled 10160 empty: 0=11
+Q5 e=55 classes 546 labelled 1908352 empty: 0=501 1=45
+Q5 e=54 classes 39747 labelled 150437760 empty: 0=34039 1=5266 2=434 3=7 4=1
+Q6 e=132 classes 122 labelled 3375360 empty: 0=122
+Q6 e=131 classes 12114 labelled 543928320 empty: 0=9588 1=2443 2=83
+24 8 1
+23 192 1
+22 7552 30
+21 158144 0
+20 1553936 0
+19 8558976 0
+Q5 53 pairs 10946548 ways 22529160 orbits 1831607
+empty 0 count 1433593
+empty 1 count 352479
+empty 2 count 42817
+empty 3 count 2570
+empty 4 count 145
+empty 5 count 3
+Q5 e=53 classes 1831607 labelled 7021399040 empty: 0=1433593 1=352479 2=42817 3=2570 4=145 5=3
+130 56 + 56 orbits 13846 tried 241920 passed 219430 feasible 56028 total 508480
+130 56 + 55 orbits 216208 tried 19937280 passed 13607590 feasible 296198 total 1689494
+130 56 + 54 orbits 641234 tried 926455296 passed 357448985 feasible 1380554 total 4105034
+130 56 + 53 orbits 834004 tried 10570233600 passed 1777926601 feasible 2078082 total 5262390
+130 55 + 55 orbits 1122378 tried 10991454144 passed 1909395741 feasible 2364650 total 5914755
+130 55 + 54 orbits 1311829 tried 30103280640 passed 3732855894 feasible 2961643 total 6990435
+130 Q6 1311829 orbits 60176851200 labelled.
+empty 0 count 912106
+empty 1 count 345891
+empty 2 count 51706
+empty 3 count 2015
+empty 4 count 111
+min degree 1 count 980
+min degree 2 count 194637
+min degree 3 count 1116204
+min degree 4 count 8
+Q6 e=130 classes 1311829 labelled 60176851200 empty: 0=912106 1=345891 2=51706 3=2015 4=111
+private/q6-130.bin: OK
+private/q6-131.bin: OK
+private/q6-132.bin: OK
+private/q5-53.bin: OK
+private/q5-54.bin: OK
+private/q5-55.bin: OK
+private/q5-56.bin: OK
+Q5 e=56 orbits=11 labelled=10160 saturated=10160 marks=20320
+Q5 e=55 orbits=546 labelled=1908352 saturated=1339392 marks=3512320
+Q5 e=54 orbits=39747 labelled=150437760 saturated=66481600 marks=289390080
+Q5 e=53 orbits=1831607 labelled=7021399040 saturated=1887820160 marks=12835346560
+Q6 e=132 orbits=122 labelled=3375360 saturated=3375360 marks=14376960
+Q6 e=131 orbits=12114 labelled=543928320 saturated=98933760 marks=1238837760
+Q6 e=130 orbits=1311829 labelled=60176851200 saturated=18415768320 marks=126828076032
+PASS row sums
+Q3 legal labelled 2902
+Q4 e=19 labelled=8558976
+Q4 e=20 labelled=1553936
+Q4 e=21 labelled=158144
+Q4 e=22 labelled=7552
+Q4 e=23 labelled=192
+Q4 e=24 labelled=8
+Q5 e=56 24+24 t=8 pairs=64 marks=2400
+Q5 e=56 24+23 t=9 pairs=1536 marks=0
+Q5 e=56 23+23 t=10 pairs=36864 marks=0
+Q5 e=56 24+22 t=10 pairs=60416 marks=17920
+Q5 e=56 23+22 t=11 pairs=485376 marks=0
+Q5 e=56 24+21 t=11 pairs=457728 marks=0
+Q5 e=55 24+24 t=7 pairs=64 marks=34560
+Q5 e=55 24+23 t=8 pairs=1536 marks=103680
+Q5 e=55 23+23 t=9 pairs=36864 marks=61440
+Q5 e=55 24+22 t=9 pairs=60416 marks=643840
+Q5 e=55 23+22 t=10 pairs=1360896 marks=675840
+Q5 e=55 24+21 t=10 pairs=1221120 marks=1009920
+Q5 e=55 22+22 t=11 pairs=4438016 marks=879360
+Q5 e=55 23+21 t=11 pairs=2746368 marks=61440
+Q5 e=55 24+20 t=11 pairs=1120512 marks=42240
+Q5 e=54 24+24 t=6 pairs=64 marks=173440
+Q5 e=54 24+23 t=7 pairs=1536 marks=1248000
+Q5 e=54 23+23 t=8 pairs=36864 marks=4654080
+Q5 e=54 24+22 t=8 pairs=60416 marks=11975680
+Q5 e=54 23+22 t=9 pairs=1449984 marks=30577920
+Q5 e=54 24+21 t=9 pairs=1265152 marks=34600960
+Q5 e=54 22+22 t=10 pairs=44411904 marks=140487680
+Q5 e=54 23+21 t=10 pairs=24726528 marks=43950720
+Q5 e=54 24+20 t=10 pairs=10636928 marks=21721600
+Q5 e=53 24+24 t=5 pairs=64 marks=360960
+Q5 e=53 24+23 t=6 pairs=1536 marks=5185920
+Q5 e=53 23+23 t=7 pairs=36864 marks=42904320
+Q5 e=53 24+22 t=7 pairs=60416 marks=82878720
+Q5 e=53 23+22 t=8 pairs=1449984 marks=447947520
+Q5 e=53 24+21 t=8 pairs=1265152 marks=440508800
+Q5 e=53 22+22 t=9 pairs=56171520 marks=3418752000
+Q5 e=53 23+21 t=9 pairs=30099456 marks=1469195520
+Q5 e=53 24+20 t=9 pairs=12387968 marks=668855040
+Q5 e=53 22+21 t=10 pairs=670277632 marks=5190704000
+Q5 e=53 23+20 t=10 pairs=180427008 marks=847111680
+Q5 e=53 24+19 t=10 pairs=43215104 marks=220942080
+Q6 e=132 56+56 t=20 pairs=89760 marks=3386880
+Q6 e=132 56+55 t=21 pairs=2139904 marks=5391360
+Q6 e=132 55+55 t=22 pairs=9502336 marks=4147200
+Q6 e=132 56+54 t=22 pairs=2102624 marks=1451520
+Q6 e=131 56+56 t=19 pairs=89760 marks=75432960
+Q6 e=131 56+55 t=20 pairs=4252464 marks=336545280
+Q6 e=131 55+55 t=21 pairs=335177536 marks=560931840
+Q6 e=131 56+54 t=21 pairs=118788576 marks=265927680
+Q6 e=130 56+56 t=18 pairs=110560 marks=1241395200
+Q6 e=130 56+55 t=19 pairs=5216560 marks=9968209920
+Q6 e=130 55+55 t=20 pairs=770537344 marks=44452204032
+Q6 e=130 56+54 t=20 pairs=290257904 marks=23038394880
+Q6 e=130 55+54 t=21 pairs=17336357760 marks=37004390400
+Q6 e=130 56+53 t=21 pairs=3585981056 marks=11123481600
+Q5 e=53 marks=12835346560 verified
+Q5 e=54 marks=289390080 verified
+Q5 e=55 marks=3512320 verified
+Q5 e=56 marks=20320 verified
+Q6 e=130 marks=126828076032 verified
+Q6 e=131 marks=1238837760 verified
+Q6 e=132 marks=14376960 verified
+PASS lower-dimensional coverage in 50 cells, 46 positive
+high 12236 faces 11515 extensions 250090 seconds 0.0900444
+Direct edge test: 5886 partial graphs, 0 feasible.
+Known completions recovered: 304 of 304.
+high 12236 faces 11515 extensions 250090 seconds 0.092876
+seconds 0.208672
+triples 5886 shape 4416 pair 1176 interiors 420302 four_lists 26544 possible 0
+high 12236 faces 11515 extensions 250090 seconds 0.0957186
+entries 250090 seconds 0.122595
+seconds 7.26649
+high 12236 faces 11515 extensions 250090 seconds 0.0888175
+entries 250090 seconds 0.119218
+anchors 0 seconds 0.119289
+anchors 2000 seconds 0.289314
+anchors 4000 seconds 0.349206
+anchors 6000 seconds 0.454577
+anchors 8000 seconds 0.804442
+anchors 10000 seconds 0.94424
+anchors 12000 seconds 1.39093
+seconds 1.57301
+high 12236 faces 11515 extensions 250090 seconds 0.0965228
+entries 250090 seconds 0.127315
+anchors 0 seconds 0.127392
+anchors 2000 seconds 2.03427
+anchors 4000 seconds 2.83917
+anchors 6000 seconds 4.16063
+anchors 8000 seconds 8.18539
+anchors 10000 seconds 9.95706
+anchors 12000 seconds 14.5444
+seconds 16.2079
+high 12236 faces 11515 extensions 250090 seconds 0.104841
+low indexed 1311829 seconds 6.06974
+entries 19064712 seconds 9.30999
+anchors 0 seconds 9.31005
+anchors 2000 seconds 13.1815
+anchors 4000 seconds 14.899
+anchors 6000 seconds 17.7625
+anchors 8000 seconds 26.4585
+anchors 10000 seconds 30.3219
+anchors 12000 seconds 40.1122
+seconds 43.6912
+high 12236 faces 11515 extensions 250090 seconds 0.142111
+low indexed 1311829 seconds 6.15059
+entries 19064712 seconds 9.36711
+anchors 0 seconds 9.36717
+anchors 2000 seconds 26.7096
+anchors 4000 seconds 36.1583
+anchors 6000 seconds 49.4777
+anchors 8000 seconds 84.0932
+anchors 10000 seconds 100.797
+anchors 12000 seconds 134.975
+seconds 146.081
+orbits [(40, 282), (41, 461), (42, 660), (43, 19)] labelled 265245120 families [((40, 132), 282), ((41, 132), 461), ((42, 131), 433), ((42, 132), 362), ((43, 131), 19)]
+missing marks Counter()
+first.csv OK [(40, 132)] 11 cells 191761920 marked labelled
+check41.csv OK [(41, 132)] 6 cells 220631040 marked labelled
+balanced.csv OK [(42, 131)] 4 cells 301271040 marked labelled
+unequal.csv OK [(42, 132)] 4 cells 307399680 marked labelled
+last.csv OK [(43, 131)] 2 cells 29030400 marked labelled
+Degree check passed for all 1422 orbits. Every orbit has a mark.
+All 27 cells match. 1050094080 ordered marked graphs.
+Overlap at 42: 135
+PASS regenerate
