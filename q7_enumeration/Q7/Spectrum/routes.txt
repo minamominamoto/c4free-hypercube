@@ -1,0 +1,13 @@
+Q5, 11 graphs. Ordered endpoint histograms for lengths 1 to 5: 1 1 10 9 11
+Q5, distinct cubic sums: 1 1 10 9 11
+Q5, smallest and largest final sums: 28142512 31814320
+Q5 rows 9, 10, 11 match at every rooted return length by Cayley-Hamilton.
+Unordered pairs with exactly one three-step walk: 48 30 24
+Q6, 122 graphs. Ordered endpoint histograms for lengths 1 to 6: 1 3 55 119 121 122
+Q6, distinct cubic sums: 1 3 53 118 121 122
+Q6, smallest and largest final sums: 11541005344 12847076396
+Q7, 1422 graphs. Ordered endpoint histograms for lengths 1 to 7: 1 1 368 1013 1377 1421 1422
+Q7, distinct cubic sums: 1 1 318 973 1375 1420 1422
+Q7, smallest and largest final sums: 8377447145472 8858536810448
+Q7 histogram ties at six steps: [[187, 211]]
+PASS. One length per dimension. No assertion of coverage or extrapolation.

@@ -1,0 +1,11 @@
+Verified 1422 square-free graphs. Each has 304 edges, 32 fours and 96 fives.
+Distinct single-length return histograms at 2, 4, 6, 8 steps: 1 16 1215 1422
+Joint rooted profiles through 6 steps: 1215 including a tie at rows 1 and 2.
+Distinct 8-step return histograms modulo 2 through 11: 29 297 1008 1147 753 1415 1153 1034 1153 1422
+Distinct sums of first, second and third powers of 8-step returns: 334 1421 1422
+The single second-moment tie is between rows 64 and 92.
+Cumulative trace signatures through lengths 2,4,...,20: 1 1 77 353 1142 1360 1390 1396 1400 1402
+Exact adjacency spectra via traces through 128: 1402, with 20 doubletons.
+Cospectral pairs (1-based data rows): 60/95 64/92 65/91 66/79 77/80 78/81 93/94 189/222 190/223 191/224 213/225 214/226 215/227 219/228 220/229 221/230 236/250 242/243 252/253 281/282
+Unmatched 8-step counts at rows 281 and 282: [(5494, 24), (8681, 24)] [(5476, 24), (8699, 24)]
+PASS. Distinctness is unconditional on coverage. Exhaustiveness requires a separate proof.
